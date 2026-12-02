@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Terraced Dawn Garden</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div id="app" class="app season-spring">
+    <header id="season-calendar" class="topbar" aria-label="Season calendar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true"></div>
+        <div>
+          <h1>Terraced Dawn Garden</h1>
+          <p id="day-label">Spring · Day 1 of 28</p>
+        </div>
+      </div>
+      <div id="calendar-strip" class="calendar-strip"></div>
+      <div class="meters" aria-label="Garden meters">
+        <span id="coin-meter">Coins 40</span>
+        <span id="water-meter">Water 10</span>
+        <span id="energy-meter">Energy 12</span>
+        <span id="weather-meter">Sunny</span>
+      </div>
+    </header>
+
+    <main class="layout">
+      <aside id="inventory-panel" class="panel left-panel" aria-label="Seed and harvest inventory">
+        <section class="gardener-card">
+          <div id="gardener" class="gardener" aria-label="Gardener holding the selected tool"></div>
+          <div>
+            <h2 id="tool-name">Watering Can</h2>
+            <p id="tool-hint">Click a dry bed to water it.</p>
+          </div>
+        </section>
+
+        <section>
+          <h2>Tools</h2>
+          <div id="tool-bar" class="tool-bar"></div>
+        </section>
+
+        <section>
+          <h2>Seed Inventory</h2>
+          <div id="seed-inventory" class="inventory-list"></div>
+        </section>
+
+        <section>
+          <h2>Harvest Basket</h2>
+          <div id="harvest-inventory" class="inventory-list"></div>
+        </section>
+      </aside>
+
+      <section id="garden-beds" class="garden-wrap" aria-label="Garden beds">
+        <div class="garden-heading">
+          <div>
+            <h2>Terraced Beds</h2>
+            <p id="bed-hint">Seed → sprout → young → bloom → ripe. Keep moisture and compost up.</p>
+          </div>
+          <button id="end-day" class="end-day" type="button">End Day · Space</button>
+        </div>
+        <div id="weather-layer" class="weather-layer" aria-hidden="true"></div>
+        <div id="bed-grid" class="bed-grid"></div>
+        <div id="toast" class="toast" role="status" aria-live="polite"></div>
+      </section>
+
+      <aside id="market-panel" class="panel right-panel" aria-label="Market and goals">
+        <section>
+          <h2>Season Goal</h2>
+          <div id="goal-card" class="goal-card"></div>
+        </section>
+        <section>
+          <h2>Market</h2>
+          <div id="market-list" class="market-list"></div>
+          <button id="sell-harvest" class="wide-button" type="button">Sell Basket</button>
+          <button id="buy-water" class="wide-button secondary" type="button">Refill Water · 3 coins</button>
+        </section>
+        <section>
+          <h2>Garden Log</h2>
+          <ol id="garden-log" class="garden-log"></ol>
+        </section>
+        <section class="help-card">
+          <h2>Controls</h2>
+          <p>Mouse: tool → bed. Keys: 1–4 tools · WASD/arrows · Enter use · Space sleep.</p>
+        </section>
+      </aside>
+    </main>
+    <div id="year-end" class="year-end hidden" role="dialog" aria-label="Year end result"></div>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
